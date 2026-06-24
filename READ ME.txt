@@ -1,0 +1,238 @@
+Hospital Management System – Project Description (SQL)
+Project Overview
+
+The Hospital Management System (HMS) is a database-driven application developed using SQL to efficiently manage the day-to-day operations of a hospital. The system maintains information about patients, doctors, appointments, treatments, and billing, reducing manual work and improving data accuracy.
+
+The primary objective of this project is to demonstrate how Relational Database Management System (RDBMS) concepts and SQL can be used to design, manage, and analyze hospital data. The project covers basic, intermediate, and advanced SQL concepts, making it suitable for academic projects, internships, and interview demonstrations.
+
+Objectives
+Store patient, doctor, appointment, treatment, and billing records securely.
+Reduce data redundancy through database normalization.
+Maintain relationships between different hospital entities.
+Generate reports using SQL queries.
+Ensure data consistency using constraints and triggers.
+Automate common operations using stored procedures.
+Perform analytical queries using advanced SQL features.
+Database Design
+
+The project consists of the following tables:
+
+1. Patients
+
+Stores patient details such as:
+
+Patient ID
+Name
+Age
+Gender
+Phone Number
+Address
+2. Doctors
+
+Stores doctor information:
+
+Doctor ID
+Doctor Name
+Specialization
+Experience
+Contact Number
+3. Appointments
+
+Maintains appointment details:
+
+Appointment ID
+Patient ID
+Doctor ID
+Appointment Date
+Status
+4. Treatments
+
+Contains treatment information:
+
+Treatment ID
+Patient ID
+Doctor ID
+Treatment Name
+Treatment Cost
+5. Billing
+
+Maintains payment details:
+
+Bill ID
+Patient ID
+Total Amount
+Payment Status
+Billing Date
+SQL Concepts Covered
+Basic SQL Concepts
+Database Creation
+CREATE DATABASE
+USE DATABASE
+Table Creation
+CREATE TABLE
+Data Types
+INT
+VARCHAR
+DATE
+DECIMAL
+Constraints
+PRIMARY KEY
+FOREIGN KEY
+NOT NULL
+UNIQUE
+CHECK
+DEFAULT
+Data Manipulation
+INSERT
+UPDATE
+DELETE
+Data Retrieval
+SELECT
+WHERE
+ORDER BY
+DISTINCT
+LIMIT
+Filtering
+LIKE
+BETWEEN
+IN
+IS NULL
+IS NOT NULL
+Intermediate SQL Concepts
+Aggregate Functions
+COUNT()
+SUM()
+AVG()
+MAX()
+MIN()
+GROUP BY
+
+Example:
+
+Number of appointments per doctor
+Total revenue generated
+HAVING Clause
+
+Filter grouped records.
+
+Joins
+INNER JOIN
+LEFT JOIN
+RIGHT JOIN
+SELF JOIN
+
+Used to connect:
+
+Patients ↔ Appointments
+Doctors ↔ Treatments
+Patients ↔ Billing
+Subqueries
+
+Examples:
+
+Patients with highest bill
+Doctors treating maximum patients
+Views
+
+Create reusable virtual tables.
+
+Example:
+
+Patient Appointment View
+Doctor Revenue View
+Indexes
+
+Improve query performance on:
+
+Patient Name
+Doctor Name
+Appointment Date
+Advanced SQL Concepts
+Window Functions
+
+Used for analytical reporting.
+
+Examples:
+
+ROW_NUMBER()
+RANK()
+DENSE_RANK()
+LEAD()
+LAG()
+
+Applications:
+
+Rank doctors by revenue.
+Find latest appointment of each patient.
+Compare previous and next appointments.
+Common Table Expressions (CTE)
+
+Improve readability of complex queries.
+
+Used for:
+
+Temporary result sets
+Revenue calculations
+Appointment summaries
+Stored Procedures
+
+Automate frequently used operations.
+
+Examples:
+
+Display patient details.
+Display appointments of a patient.
+Calculate total bill.
+Show pending bills.
+Triggers
+
+Automatically execute SQL statements.
+
+Examples:
+
+Convert patient names to uppercase.
+Prevent negative treatment cost.
+Automatically set billing status to "Pending".
+Update billing after payment.
+Transactions
+
+Ensure data consistency.
+
+Commands:
+
+BEGIN TRANSACTION
+COMMIT
+ROLLBACK
+SAVEPOINT
+
+Example:
+If billing fails after treatment insertion, rollback all changes.
+
+Normalization
+
+Database designed using normalization principles:
+
+First Normal Form (1NF)
+Atomic values
+No repeating groups
+Second Normal Form (2NF)
+Remove partial dependency
+Third Normal Form (3NF)
+Remove transitive dependency
+
+Benefits:
+
+Reduced redundancy
+Improved consistency
+Easier maintenance
+Referential Integrity
+
+Maintained using Foreign Keys.
+
+Relationships:
+
+One Patient → Many Appointments
+One Doctor → Many Appointments
+One Patient → Many Treatments
+One Doctor → Many Treatments
+One Patient → Many Bills
